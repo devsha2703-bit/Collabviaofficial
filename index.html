@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Collabvia is an influencer marketing agency connecting brands and creators across niches in India.">
+<meta name="keywords" content="Collabvia, influencer marketing agency India, creators, brand collaborations, influencer campaigns">
+<meta name="author" content="Dev Kumar, Collabvia">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://YOUR-DOMAIN-HERE.example/">
+<meta property="og:title" content="Collabvia — Brands × Creators">
+<meta property="og:description" content="Creator-brand collaborations built around relevance, clear campaigns and transparent communication.">
+<title>Collabvia — Influencer Marketing Agency</title>
+<style>
+:root{--bg:#07080c;--panel:#10131b;--panel2:#0c0f15;--line:#252a37;--muted:#9da3b3;--text:#f8f9fc;--lime:#baff5a;--white:#f3f4f6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}a{text-decoration:none;color:inherit}.wrap{width:min(1180px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:50;background:#07080ce8;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:74px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:23px;font-weight:900;letter-spacing:-1px}.logo i{font-style:normal;color:var(--lime)}.navlinks{display:flex;gap:22px;color:#b8bdca;font-size:14px}.navlinks a:hover{color:#fff}.talk{background:var(--lime);color:#080a09;padding:11px 16px;border-radius:11px;font-weight:850}
+.hero{padding:100px 0 70px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:700px;height:700px;right:-300px;top:-250px;background:radial-gradient(circle,#baff5a16,transparent 65%);pointer-events:none}.pill{display:inline-block;border:1px solid #343949;background:#11141b;padding:7px 12px;border-radius:999px;color:#c9ced9;font-size:12px;font-weight:800}.hero h1{font-size:clamp(48px,8vw,94px);line-height:.95;letter-spacing:-6px;max-width:920px;margin:22px 0}.hero h1 span{color:var(--lime)}.hero p{max-width:720px;color:var(--muted);font-size:18px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:27px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:12px;background:var(--lime);color:#080a09;font-weight:850;border:1px solid var(--lime);cursor:pointer}.btn.dark{background:#151821;color:#fff;border-color:#353a49}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:58px}.metric{background:#0d1016;border:1px solid var(--line);border-radius:17px;padding:20px}.metric b{display:block;font-size:19px}.metric small{color:#858b9b}
+section{padding:86px 0}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:850;color:#828999}h2{font-size:43px;line-height:1.05;letter-spacing:-2.5px;margin:9px 0 13px}.lead{color:var(--muted);max-width:730px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:34px}.card{background:var(--panel);border:1px solid var(--line);border-radius:21px;padding:27px;min-height:190px}.icon{font-size:25px;margin-bottom:20px}.card h3{margin:0 0 7px}.card p{color:#969baa;font-size:14px}
+.nichebox{margin-top:30px;padding:30px;background:linear-gradient(135deg,#12161f,#0c0f15);border:1px solid var(--line);border-radius:24px}.niches{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.niche{border:1px solid #303646;background:#11151d;color:#cbd0dc;border-radius:999px;padding:10px 14px;cursor:pointer}.niche.active,.niche:hover{border-color:var(--lime);color:var(--lime)}#selected{color:#aab0bd;font-size:14px;margin-top:15px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px}.step{border-top:1px solid #414756;padding:20px 0}.num{font-size:11px;color:#737989;margin-bottom:25px}.step p{color:#949aa8;font-size:14px}
+.panelgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:27px}.panel input,.panel select,.panel textarea{width:100%;margin:7px 0 14px;padding:12px 13px;border:1px solid #303646;background:#0a0c11;color:#fff;border-radius:10px}.panel textarea{min-height:90px}.panel label{font-size:12px;color:#a8adba}
+.manage{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}.manage .card{min-height:165px}.tag{display:inline-block;padding:5px 8px;border:1px solid #353a49;border-radius:8px;font-size:11px;color:#9fa5b4;margin-bottom:14px}
+.clients{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:28px}.client{min-height:70px;border:1px dashed #353a47;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#737989;font-size:12px;text-align:center;padding:10px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:16px}.profile,.trust{background:var(--panel);border:1px solid var(--line);border-radius:23px;padding:30px}.profile h3{font-size:28px;margin:8px 0}.profile p,.trust li{color:#979dac}.contactline{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.contactline a{padding:10px 13px;border:1px solid #353a49;border-radius:10px}
+.cta{background:var(--white);color:#090a0e;border-radius:28px;padding:54px}.cta p{color:#555a66;max-width:650px}.cta .btn{background:#090a0e;color:#fff;border-color:#090a0e}
+footer{border-top:1px solid var(--line);padding:30px 0;color:#7d8391;font-size:13px}.notice{font-size:12px;color:#737987;margin-top:12px}
+@media(max-width:820px){.navlinks{display:none}.hero{padding-top:70px}.hero h1{letter-spacing:-4px}.metrics,.grid,.steps,.panelgrid,.manage,.about,.clients{grid-template-columns:1fr}section{padding:65px 0}.cta{padding:35px 24px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav">
+<a class="logo" href="#">Collabvia<i>.</i></a>
+<div class="navlinks"><a href="#brands">Brands</a><a href="#creators">Creators</a><a href="#campaigns">Campaigns</a><a href="#tools">Tools</a><a href="#message">Message</a><a href="#about">About</a></div>
+<a class="talk" href="https://wa.me/917909088826" target="_blank">Talk to us</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<div class="pill">Influencer Marketing Agency • Bihar, India</div>
+<h1>Turn attention into <span>collaboration.</span></h1>
+<p>Collabvia connects brands with creators across niches through structured campaigns, clear deliverables and a creator-first workflow.</p>
+<div class="actions"><a class="btn" href="#brands">Start a Brand Campaign</a><a class="btn dark" href="#creators">Join as Creator</a></div>
+<div class="metrics">
+<div class="metric"><b>Multi-niche</b><small>Creators across categories</small></div>
+<div class="metric"><b>Campaign-ready</b><small>Brief → match → delivery</small></div>
+<div class="metric"><b>Creator-first</b><small>Relevant opportunities</small></div>
+<div class="metric"><b>India</b><small>Based in Bihar</small></div>
+</div>
+</div></header>
+
+<section id="brands"><div class="wrap">
+<div class="eyebrow">For brands</div><h2>Build campaigns around the right creators.</h2><p class="lead">From creator discovery to campaign coordination, keep the process clear and professional.</p>
+<div class="grid">
+<div class="card"><div class="icon">⌁</div><h3>Creator discovery</h3><p>Filter by niche, platform and campaign fit instead of choosing randomly.</p></div>
+<div class="card"><div class="icon">◫</div><h3>Campaign management</h3><p>Keep briefs, deliverables, deadlines and status organised.</p></div>
+<div class="card"><div class="icon">↗</div><h3>Results workflow</h3><p>Track agreed outcomes and maintain a record of completed campaigns.</p></div>
+</div>
+</div></section>
+
+<section id="creators"><div class="wrap">
+<div class="eyebrow">Creator network</div><h2>Every niche has a place.</h2><p class="lead">Choose your primary niche now. Later, this selector can connect directly to a creator database and matching engine.</p>
+<div class="nichebox">
+<strong>What do you create?</strong>
+<div class="niches">
+<button class="niche" data-n="Fashion & Lifestyle">Fashion & Lifestyle</button><button class="niche" data-n="Beauty">Beauty</button><button class="niche" data-n="Fitness & Sports">Fitness & Sports</button><button class="niche" data-n="Food">Food</button><button class="niche" data-n="Travel">Travel</button><button class="niche" data-n="Tech & Gadgets">Tech & Gadgets</button><button class="niche" data-n="Gaming">Gaming</button><button class="niche" data-n="Education">Education</button><button class="niche" data-n="Finance">Finance</button><button class="niche" data-n="Comedy">Comedy</button><button class="niche" data-n="Music">Music</button><button class="niche" data-n="Automobile">Automobile</button><button class="niche" data-n="Business">Business</button><button class="niche" data-n="Health & Wellness">Health & Wellness</button><button class="niche" data-n="Home & Decor">Home & Decor</button><button class="niche" data-n="Parenting & Family">Parenting & Family</button><button class="niche" data-n="Other">Other</button>
+</div><div id="selected">Selected: None</div>
+<div class="actions"><a class="btn" href="https://wa.me/917909088826?text=Hi%20Collabvia%2C%20I%20want%20to%20join%20as%20a%20creator.">Continue as Creator</a></div>
+</div></div></section>
+
+<section id="campaigns"><div class="wrap">
+<div class="eyebrow">Campaign engine</div><h2>One workflow, from brief to invoice.</h2>
+<div class="steps">
+<div class="step"><div class="num">01 / BRIEF</div><h3>Campaign brief</h3><p>Record objective, niche, platform, deliverables and budget.</p></div>
+<div class="step"><div class="num">02 / MATCH</div><h3>Creator shortlist</h3><p>Compare suitable creators and select the collaboration.</p></div>
+<div class="step"><div class="num">03 / AGREEMENT</div><h3>Agreement</h3><p>Generate a structured agreement from campaign details.</p></div>
+<div class="step"><div class="num">04 / FOLLOW-UP</div><h3>Review & grow</h3><p>Review the collaboration and keep real campaign records for future work.</p></div>
+</div>
+</div></section>
+
+
+
+<section><div class="wrap">
+<div class="eyebrow">Clients & collaborations</div><h2>Show real work as it happens.</h2><p class="lead">These slots are intentionally placeholders. Replace them with the names/logos of companies and creators you actually work with.</p>
+<div class="clients"><div class="client">Client slot 01</div><div class="client">Client slot 02</div><div class="client">Client slot 03</div><div class="client">Creator slot 01</div><div class="client">Creator slot 02</div></div>
+</div></section>
+
+
+<section id="message"><div class="wrap">
+<div class="eyebrow">Direct message</div><h2>Brands and creators can reach Collabvia.</h2>
+<p class="lead">For now, messages open directly in WhatsApp. Later, this can be connected to a database/admin inbox.</p>
+<div class="panelgrid">
+<div class="panel"><h3>Brand message</h3>
+<label>Name / Company<input id="brandName" placeholder="Your name or company"></label>
+<label>Message<textarea id="brandMsg" placeholder="Tell us about your campaign..."></textarea></label>
+<button class="btn" onclick="sendBrand()">Send message</button>
+</div>
+<div class="panel"><h3>Creator message</h3>
+<label>Name<input id="creatorName" placeholder="Your name"></label>
+<label>Niche<input id="creatorNiche" placeholder="e.g. Gaming, Food, Fashion"></label>
+<label>Message<textarea id="creatorMsg" placeholder="Tell us about your content..."></textarea></label>
+<button class="btn" onclick="sendCreator()">Send message</button>
+</div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap"><div class="about">
+<div class="profile"><div class="eyebrow">Founder</div><h3>Dev Kumar</h3><p>Founder, Collabvia</p><p>Building a practical bridge between brands and creators from Bihar to the wider Indian creator economy.</p><div class="contactline"><a href="tel:+917909088826">+91 79090 88826</a><a href="https://wa.me/917909088826">WhatsApp</a></div><p class="notice">Business email: <b>Coming soon</b><br>Instagram: <b>Coming soon</b></p></div>
+<div class="trust"><div class="eyebrow">Trust layer</div><h3>Real proof beats fake proof.</h3><ul><li>Clear campaign expectations</li><li>Transparent communication</li><li>Real client/creator records can be added here</li><li>No invented testimonials, logos or performance numbers</li><li>Ready to grow into dashboards and campaign management</li></ul></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="cta">
+<div class="eyebrow">Collabvia</div><h2>Ready for the next collaboration?</h2><p>Based in Bihar, India. Add your official business email, Instagram and verified client proof whenever they’re ready.</p>
+<div class="actions"><a class="btn" href="https://wa.me/917909088826">Talk to us</a><a class="btn dark" href="tel:+917909088826">Call +91 79090 88826</a></div>
+</div></div></section>
+
+<footer><div class="wrap">© 2026 Collabvia · Founded by Dev Kumar · Bihar, India · Business email: coming soon · Instagram: coming soon</div></footer>
+
+<script>
+document.querySelectorAll('.niche').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.niche').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('selected').textContent='Selected: '+b.dataset.n;}));
+ | Bill to: ${to} | ${d} | Total: ₹${a}. Add your legal/tax details before issuing a real invoice.`}
+function sendBrand(){const n=document.getElementById('brandName').value||'Brand';const m=document.getElementById('brandMsg').value||'I want to discuss a campaign.';location.href='https://wa.me/917909088826?text='+encodeURIComponent('Hi Collabvia, I am '+n+'. Brand enquiry: '+m);}
+function sendCreator(){const n=document.getElementById('creatorName').value||'Creator';const niche=document.getElementById('creatorNiche').value||'Creator';const m=document.getElementById('creatorMsg').value||'I want to join Collabvia.';location.href='https://wa.me/917909088826?text='+encodeURIComponent('Hi Collabvia, I am '+n+' ('+niche+'). Creator enquiry: '+m);}
+</script>
+</body></html>
